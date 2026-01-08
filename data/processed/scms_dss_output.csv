@@ -1,0 +1,35 @@
+Country,Shipment Mode,Vendor,Freight Cost (USD),Weight (Kilograms),risk_probability,risk_level,recommended_priority,recommended_action
+Zambia,Truck,SCMS from RDC,4337.465,975.5,0.0540667972542735,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,13721.28,3023.0,0.8357839434239408,high,P1 - Immediate,"Escalate: prioritize shipment, notify operations manager, and consider alternative routing"
+Nigeria,Air,Abbott GmbH & Co. KG,3906.29,512.0,0.0161119942160677,low,P3 - Normal,No action: normal monitoring is sufficient
+Nigeria,Air,SCMS from RDC,4337.465,975.5,0.0710084169092308,low,P3 - Normal,No action: normal monitoring is sufficient
+Nigeria,Air,Aurobindo Pharma Limited,5920.42,504.0,0.0114338889378947,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,13325.0,4026.0,0.8236401201629376,high,P1 - Immediate,"Escalate: prioritize shipment, notify operations manager, and consider alternative routing"
+Zambia,Air,Abbott GmbH & Co. KG,5157.65,857354.0,2.117324159938413e-09,low,P3 - Normal,No action: normal monitoring is sufficient
+Zambia,Air,SCMS from RDC,13267.3,3254.0,0.2003767171397817,low,P3 - Normal,No action: normal monitoring is sufficient
+Nigeria,Air,SCMS from RDC,4337.465,975.5,0.0710084169092308,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,4200.78,399.0,0.513426942984729,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Zambia,Truck,SCMS from RDC,24405.0,8554.0,0.6027467662178396,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Nigeria,Air,Aurobindo Pharma Limited,4337.465,975.5,0.0086800338261553,low,P3 - Normal,No action: normal monitoring is sufficient
+Nigeria,Air,SCMS from RDC,4337.465,975.5,0.0710084169092308,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,4337.465,975.5,0.5165903961820816,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Nigeria,Air,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",4474.15,702.0,0.0308076982760563,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,4963.0,1554.0,0.5404834456144824,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Nigeria,Air,SCMS from RDC,4337.465,975.5,0.0710084169092308,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,4337.465,975.5,0.5165903961820816,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Côte d'Ivoire,Air,SCMS from RDC,4147.9,354.0,0.5113834207108248,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Côte d'Ivoire,Air,SCMS from RDC,4337.465,975.5,0.5165903961820816,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Côte d'Ivoire,Air,SCMS from RDC,4337.465,975.5,0.5165903961820816,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Côte d'Ivoire,Air,SCMS from RDC,4337.465,975.5,0.5165903961820816,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Côte d'Ivoire,Air,SCMS from RDC,1301.0,170.0,0.3926865768925712,low,P3 - Normal,No action: normal monitoring is sufficient
+Nigeria,Air,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",6197.0,3265.0,0.0390746400287239,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,4337.465,975.5,0.5165903961820816,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Côte d'Ivoire,Air,SCMS from RDC,4337.465,975.5,0.5165903961820816,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Nigeria,Air,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",22838.29,2603.0,0.4120692605668665,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Zambia,Air,Abbott GmbH & Co. KG,1187.19,171.0,0.0076854398310624,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,1301.0,170.0,0.3926865768925712,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,23907.05,2510.0,0.9668102970214087,high,P1 - Immediate,"Escalate: prioritize shipment, notify operations manager, and consider alternative routing"
+Côte d'Ivoire,Air,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",1711.86,68.0,0.2192770852529192,low,P3 - Normal,No action: normal monitoring is sufficient
+Zambia,Air,Aurobindo Pharma Limited,14364.29,3217.0,0.0334687794072378,low,P3 - Normal,No action: normal monitoring is sufficient
+Côte d'Ivoire,Air,SCMS from RDC,4337.465,975.5,0.5165903961820816,medium,P2 - Watchlist,Monitor: track shipment more frequently and prepare a contingency plan
+Nigeria,Air,SCMS from RDC,4337.465,975.5,0.0710084169092308,low,P3 - Normal,No action: normal monitoring is sufficient
