@@ -1,0 +1,38 @@
+TARGET & DELAY DEFINITION SUMMARY
+--------------------------------------------------------------------------------
+Generated: 2026-01-16T19:55:12
+Input file:  /Users/ismaildemircan/Desktop/dss-scms-disruption/data/interim/scms_clean.csv
+Output file: /Users/ismaildemircan/Desktop/dss-scms-disruption/data/processed/scms_with_target.csv
+
+1) TARGET VARIABLES CREATED
+--------------------------------------------------------------------------------
+delay_days  = Delivered to Client Date - Scheduled Delivery Date (days)
+late_flag   = 1 if delay_days > 0 else 0 (NaN preserved)
+delay_bucket= early / on_time / late_1_3 / late_4_7 / late_8_14 / late_15_plus
+
+2) BASIC STATS
+--------------------------------------------------------------------------------
+Rows: 10324
+delay_days non-null: 10324
+delay_days missing:  0
+delay_days min: -372
+delay_days max: 192
+delay_days mean: -6.024
+delay_days median: 0.000
+late_flag rate (delay_days > 0): 0.1149
+
+3) DELAY BUCKET COUNTS
+--------------------------------------------------------------------------------
+     on_time : 6324
+       early : 2814
+late_15_plus : 495
+   late_8_14 : 271
+    late_4_7 : 231
+    late_1_3 : 189
+
+NOTES
+--------------------------------------------------------------------------------
+- No rows were dropped.
+- No missing values were imputed.
+- If delay_days is missing, late_flag is kept as NaN.
+- Negative delay_days means early delivery (not a disruption).

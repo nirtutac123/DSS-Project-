@@ -1,0 +1,26 @@
+DATA CLEANING SUMMARY
+--------------------------------------------------------------------------------
+Generated: 2026-01-16T19:51:59
+Source file: /Users/ismaildemircan/Desktop/dss-scms-disruption/data/raw/SCMS_Delivery_History_Dataset.csv
+Initial shape: 10324 rows x 33 columns
+
+1) DATE CONVERSIONS
+--------------------------------------------------------------------------------
+Scheduled Delivery Date: non-null before=10324, non-null after(datetime)=10324
+Delivered to Client Date: non-null before=10324, non-null after(datetime)=10324
+Delivery Recorded Date: non-null before=10324, non-null after(datetime)=10324
+
+2) MIXED NUMERIC CONVERSIONS
+--------------------------------------------------------------------------------
+Weight (Kilograms): non-null before=10324, non-null after(float)=6372, zeros preserved=1
+Freight Cost (USD): non-null before=10324, non-null after(float)=6198, zeros preserved=0
+Line Item Insurance (USD): non-null before=10037, non-null after(float)=10037, zeros preserved=54
+
+3) CLEANING GUARANTEES
+--------------------------------------------------------------------------------
+- No rows were dropped.
+- No missing values were imputed.
+- Text values in numeric-like columns were converted to NaN.
+- Valid zero values were preserved.
+
+Final shape: 10324 rows x 33 columns

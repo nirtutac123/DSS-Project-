@@ -1,0 +1,36 @@
+FEATURE ENGINEERING SUMMARY
+--------------------------------------------------------------------------------
+Generated: 2026-01-16T20:00:16
+Input file:  /Users/ismaildemircan/Desktop/dss-scms-disruption/data/processed/scms_with_target.csv
+Output (wide): /Users/ismaildemircan/Desktop/dss-scms-disruption/data/processed/scms_features.csv
+Output (model): /Users/ismaildemircan/Desktop/dss-scms-disruption/data/processed/scms_model_input.csv
+
+1) ROWS / COLUMNS
+--------------------------------------------------------------------------------
+Rows: 10324
+Columns (wide): 57
+Columns (model): 52
+
+2) ENGINEERED FEATURES ADDED (KEY ONES)
+--------------------------------------------------------------------------------
+- recording_delay_days
+- schedule_to_record_days
+- po_to_scheduled_days
+- pq_to_po_days
+- scheduled_year
+- scheduled_month
+- scheduled_week
+- scheduled_weekday
+- scheduled_is_weekend
+- delivered_year
+- delivered_month
+- delivered_week
+- delivered_weekday
+- delivered_is_weekend
+
+3) GUARANTEES
+--------------------------------------------------------------------------------
+- No rows were dropped.
+- No missing values were imputed.
+- Categorical columns were cleaned with strip() only (no encoding yet).
+- Model encoding/scaling will be handled in Phase 6 (Modeling).

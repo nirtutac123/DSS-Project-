@@ -1,0 +1,104 @@
+DATASET PROFILING REPORT
+Generated: 2026-01-16T19:46:16
+Source file: SCMS_Delivery_History_Dataset.csv
+
+1) SHAPE
+--------------------------------------------------------------------------------
+Rows: 10324
+Columns: 33
+
+2) COLUMNS AND DATA TYPES (ORIGINAL ORDER)
+--------------------------------------------------------------------------------
+01. ID -> int64
+02. Project Code -> object
+03. PQ # -> object
+04. PO / SO # -> object
+05. ASN/DN # -> object
+06. Country -> object
+07. Managed By -> object
+08. Fulfill Via -> object
+09. Vendor INCO Term -> object
+10. Shipment Mode -> object
+11. PQ First Sent to Client Date -> object
+12. PO Sent to Vendor Date -> object
+13. Scheduled Delivery Date -> object
+14. Delivered to Client Date -> object
+15. Delivery Recorded Date -> object
+16. Product Group -> object
+17. Sub Classification -> object
+18. Vendor -> object
+19. Item Description -> object
+20. Molecule/Test Type -> object
+21. Brand -> object
+22. Dosage -> object
+23. Dosage Form -> object
+24. Unit of Measure (Per Pack) -> int64
+25. Line Item Quantity -> int64
+26. Line Item Value -> float64
+27. Pack Price -> float64
+28. Unit Price -> float64
+29. Manufacturing Site -> object
+30. First Line Designation -> object
+31. Weight (Kilograms) -> object
+32. Freight Cost (USD) -> object
+33. Line Item Insurance (USD) -> float64
+
+3) MISSING VALUES (ONLY NON-ZERO)
+--------------------------------------------------------------------------------
+Dosage -> 1736 (16.82%)
+Shipment Mode -> 360 (3.49%)
+Line Item Insurance (USD) -> 287 (2.78%)
+
+4) DUPLICATES
+--------------------------------------------------------------------------------
+Duplicate FULL rows: 0 (0.00%)
+Duplicate ID: 0 (0.00%)
+
+5) UNIQUE COUNTS (NUNIQUE, EXCLUDING NaN)
+--------------------------------------------------------------------------------
+ID -> 10324
+Line Item Value -> 8741
+ASN/DN # -> 7030
+Freight Cost (USD) -> 6733
+Line Item Insurance (USD) -> 6722
+PO / SO # -> 6233
+Line Item Quantity -> 5065
+Weight (Kilograms) -> 4688
+Delivered to Client Date -> 2093
+Delivery Recorded Date -> 2042
+Scheduled Delivery Date -> 2006
+PQ # -> 1237
+Pack Price -> 1175
+PO Sent to Vendor Date -> 897
+PQ First Sent to Client Date -> 765
+Item Description -> 184
+Unit Price -> 183
+Project Code -> 142
+Manufacturing Site -> 88
+Molecule/Test Type -> 86
+Vendor -> 73
+Dosage -> 54
+Brand -> 48
+Country -> 43
+Unit of Measure (Per Pack) -> 31
+Dosage Form -> 17
+Vendor INCO Term -> 8
+Sub Classification -> 6
+Product Group -> 5
+Managed By -> 4
+Shipment Mode -> 4
+First Line Designation -> 2
+Fulfill Via -> 2
+
+6) TYPE ANOMALIES (OBJECT COLUMNS THAT LOOK NUMERIC/DATE)
+--------------------------------------------------------------------------------
+Object columns that LOOK NUMERIC (suggest convert to float):
+- (none detected)
+
+Object columns that LOOK LIKE DATES (suggest convert to datetime):
+- Scheduled Delivery Date
+- Delivered to Client Date
+- Delivery Recorded Date
+
+END
+--------------------------------------------------------------------------------

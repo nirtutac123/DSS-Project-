@@ -1,0 +1,44 @@
+SANITY CHECKS SUMMARY
+--------------------------------------------------------------------------------
+Generated: 2026-01-16T20:06:17
+Input file: /Users/ismaildemircan/Desktop/dss-scms-disruption/data/processed/scms_features.csv
+
+1) BASIC COUNTS
+--------------------------------------------------------------------------------
+Rows: 10324
+delay_days non-null: 10324
+late_flag non-null:  10324
+Late rate (late_flag mean): 0.1149
+
+2) DELAY DISTRIBUTION (days)
+--------------------------------------------------------------------------------
+ count: 10324.0000
+  mean: -6.0235
+   std: 27.2336
+   min: -372.0000
+    1%: -125.0000
+    5%: -52.0000
+   25%: -3.0000
+   50%: 0.0000
+   75%: 0.0000
+   95%: 14.0000
+   99%: 56.0000
+   max: 192.0000
+
+3) EXTREME VALUES (NOT REMOVED)
+--------------------------------------------------------------------------------
+delay_days < -60: 440
+delay_days >  60: 85
+
+4) FIGURES GENERATED
+--------------------------------------------------------------------------------
+reports/figures/fig_delay_distribution.png
+reports/figures/fig_late_rate_by_shipment_mode.png
+reports/figures/fig_late_rate_top_countries.png
+reports/figures/fig_delay_vs_value.png
+
+NOTES
+--------------------------------------------------------------------------------
+- No rows were dropped.
+- No missing values were imputed.
+- Extremes are reported for transparency; handling decisions come later if needed.

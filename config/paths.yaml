@@ -1,0 +1,16 @@
+# Centralized path configuration for the DSS pipeline
+# Paths are relative to the project root
+
+data:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  marts: data/marts
+
+reports:
+  profiling: reports/profiling
+  cleaning: reports/cleaning
+  figures: reports/figures
+  evaluation: reports/evaluation
+
+models: models
